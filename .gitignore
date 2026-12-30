@@ -1,0 +1,12 @@
+node_modules
+.next
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Documentos internos: el repositorio es público
+docs/01-investigacion.md
+docs/02-estrategia.md
+docs/04-funciones-y-pendientes.md

@@ -1,0 +1,62 @@
+{
+  "fachada": {
+    "src": "/fotos/fachada.jpg",
+    "ancho": 646,
+    "alto": 487,
+    "borrosa": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoQAAwAAsBMJQBOgCKUqLRPXpAsaAD+4aeORUaBQZvJ5xhMGuGNCB1PB+mBeiZ6jF+SJKUrtP23vNNZGuEiGKLm1cMiQAAA"
+  },
+  "pareja-arcos": {
+    "src": "/fotos/pareja-arcos.jpg",
+    "ancho": 3072,
+    "alto": 3840,
+    "borrosa": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQAgCdASoNABAAAsBMJbACdAEQ0sYgIx4VUQAA/a7elB9jFWdeH0hcOWD3x20yW7p0ggpSXclVwJvwg4Wf3XufaKJZVaRvcr8HfX0ShtflVcOKar2x3SA+mCpcXuM8w+I8JUmpsSOn6T7vZjyJoxZnYAA="
+  },
+  "pareja-caballo": {
+    "src": "/fotos/pareja-caballo.jpg",
+    "ancho": 2048,
+    "alto": 1365,
+    "borrosa": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAQCdASoQAAsAAsBMJbACdAD2HW3oAP75Soh+9IF4LWP2pAs4+5Xsm0c0ObkDN5n0szgyD7qv/u5L0gn91TPu0+v693G5CWQr+fM8XyKUfF5356ldIm8RchjuRMIAAAA="
+  },
+  "pareja-cerca": {
+    "src": "/fotos/pareja-cerca.jpg",
+    "ancho": 1852,
+    "alto": 2318,
+    "borrosa": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAQCdASoNABAAAsBMJaACdAEK3SiK6kAA/gp6wCMciwxTi4B6m5WCDjb7uojGn0uy5EW2uLv2ztHIHofRfDQFhiT2zi2tp9jb3N0ZYUMGN7lS42WuySneGNJirw3K6J+8+ANSQhnLaq4UnQ14pjAAAAA="
+  },
+  "restauracion-antes": {
+    "src": "/fotos/restauracion-antes.jpg",
+    "ancho": 1126,
+    "alto": 1500,
+    "borrosa": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoMABAAAsBMJYwCdAEWYUz9PfxasAD+mtvC57nCIsmCy/RZzK6jtXBPzek8VcVLsD6vUmzFTmMNFyNPxbFtHes/DmG8eamIeDcnL73i8W8M+6EPLGiEKUCAwMm/B7/QAAA="
+  },
+  "restauracion-despues": {
+    "src": "/fotos/restauracion-despues.jpg",
+    "ancho": 1024,
+    "alto": 1536,
+    "borrosa": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwAgCdASoLABAAAsBMJQBOgB6UsUrruS/GAAD94315j6ZJxEVYDXhW/ZsAe5O2rWdjCDFO8pk7iN4/Lrawo3hjZOtKFBtsgKEdjcp7dB69kW4VXF0w+92wTO8lHxfgBX+Jgp+Ujz5hwAAA"
+  },
+  "xv-bosque": {
+    "src": "/fotos/xv-bosque.jpg",
+    "ancho": 2560,
+    "alto": 3840,
+    "borrosa": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQAgCdASoLABAAAsBMJagCdBPABdlVKST5QUAA/u3j6RBr7QqwWu7ZuKd+SNzMffwqxGGiowzdztSNaiU8aMRI3m+aM46xjkv2ui6q9PhYxfxQwOkLg7tA1KxXHpYmTfOL4xCMeWpGXktAAAA="
+  },
+  "xv-corona": {
+    "src": "/fotos/xv-corona.jpg",
+    "ancho": 1365,
+    "alto": 2048,
+    "borrosa": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACQAgCdASoLABAAAsBMJagCdAYs3n6txqEPKh9bsAD+7SGH1JHWORO/2qwkgPVvMBnSvvTT3LNxSO/uAcrqaN9EMS+PSkUmVOT0l7ZbovvKi90V+jM786d8mr+xv7rmWVCjUjPvgUN0CxyEGiXwKQ/gAAA="
+  },
+  "xv-jardin": {
+    "src": "/fotos/xv-jardin.jpg",
+    "ancho": 2560,
+    "alto": 3840,
+    "borrosa": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwAgCdASoLABAAAsBMJQBOgMW53FaUpsdjP/gAAP7SpyhV2bM3prTppaznWo5o9uoYjc8IPzIEHx90ru9cuysj3pcc7Hn8ysB03T6ti8RH8GiOlQpektCq2ISOToW+/RNh0beyA5Iu836Rn2wAAA=="
+  },
+  "xv-ramo": {
+    "src": "/fotos/xv-ramo.jpg",
+    "ancho": 1221,
+    "alto": 1526,
+    "borrosa": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoNABAAAsBMJbACdADc6umGKAAA/vRalLyganLz2WIxYxdorkQJIpOvMY8Gl9+UfeJDyvmMo/fjsrbuUREouw4TjlLb9VeOS90Py5jK3nhPQ9cd12lcCtFdNMAAAA=="
+  }
+}
